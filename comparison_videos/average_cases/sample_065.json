@@ -1,0 +1,15 @@
+{
+  "sample_id": "sample_065",
+  "input_text": "Nice to meet you",
+  "sign_type": "single_hand_static",
+  "metrics": {
+    "fvd_biflow": 114.29126051926644,
+    "fvd_diffusion": 142.55259171665116,
+    "ssim_biflow": 0.8675499537881556,
+    "ssim_diffusion": 0.8166041534170241,
+    "temporal_biflow": 0.8630606539435759,
+    "temporal_diffusion": 0.79741373687897
+  },
+  "selection_criteria": "comparison",
+  "generated_at": "2026-01-09T22:44:55.423930"
+}

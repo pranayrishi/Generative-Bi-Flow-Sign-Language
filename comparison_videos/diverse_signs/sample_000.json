@@ -1,0 +1,15 @@
+{
+  "sample_id": "sample_000",
+  "input_text": "Hello",
+  "sign_type": "single_hand_static",
+  "metrics": {
+    "fvd_biflow": 96.04917080667383,
+    "fvd_diffusion": 139.242752035005,
+    "ssim_biflow": 0.787982355174073,
+    "ssim_diffusion": 0.815108429644093,
+    "temporal_biflow": 0.9049927812260489,
+    "temporal_diffusion": 0.872532510106405
+  },
+  "selection_criteria": "comparison",
+  "generated_at": "2026-01-09T22:44:57.058514"
+}

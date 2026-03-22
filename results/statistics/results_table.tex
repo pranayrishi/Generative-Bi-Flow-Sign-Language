@@ -1,0 +1,19 @@
+\begin{table}[h]
+\centering
+\caption{Statistical Comparison of BiFlow vs Diffusion}
+\label{tab:statistical_comparison}
+\begin{tabular}{lcccccc}
+\toprule
+Metric & BiFlow & Diffusion & Diff (95\% CI) & Cohen's d & p-value & Sig. \\
+\midrule
+FVD & 124.566 & 144.589 & -20.023 [-23.673, -16.394] & -1.03 & 8.48e-22 & *** \\
+FID & 41.415 & 48.390 & -6.975 [-8.666, -5.234] & -0.76 & 7.23e-14 & *** \\
+SSIM & 0.826 & 0.788 & 0.038 [0.028, 0.049] & 0.69 & 5.13e-12 & *** \\
+PSNR & 24.513 & 23.331 & 1.182 [0.655, 1.709] & 0.44 & 1.88e-05 & *** \\
+BLEU-4 & 0.185 & 0.161 & 0.024 [0.015, 0.032] & 0.54 & 8.16e-08 & *** \\
+ROUGE-L & 0.376 & 0.350 & 0.027 [0.015, 0.039] & 0.42 & 1.68e-05 & *** \\
+Temporal_Coherence & 0.893 & 0.842 & 0.051 [0.042, 0.060] & 1.18 & 1.63e-22 & *** \\
+Inference_FPS & 45.190 & 8.333 & 36.857 [36.120, 37.610] & 9.62 & 1.12e-169 & *** \\
+\bottomrule
+\end{tabular}
+\end{table}

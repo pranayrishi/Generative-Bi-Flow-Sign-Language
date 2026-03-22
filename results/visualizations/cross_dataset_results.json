@@ -1,0 +1,22 @@
+{
+  "PHOENIX (DGS)": {
+    "BLEU-4": 0.18,
+    "FVD": 125.3,
+    "SSIM": 0.82
+  },
+  "How2Sign (ASL)": {
+    "BLEU-4": 0.15,
+    "FVD": 138.7,
+    "SSIM": 0.79
+  },
+  "CSL-Daily (CSL)": {
+    "BLEU-4": 0.14,
+    "FVD": 145.2,
+    "SSIM": 0.77
+  },
+  "AUTSL (TSL)": {
+    "BLEU-4": 0.12,
+    "FVD": 152.8,
+    "SSIM": 0.75
+  }
+}

@@ -1,0 +1,94 @@
+# Stage 3: Token Translator Training
+
+# Model Configuration
+translator_config:
+  text_vocab_size: 32000
+  text_embed_dim: 512
+  max_text_length: 256
+  target_vocab_size: 64000  # FSQ codebook size
+  max_target_length: 256
+  hidden_dim: 512
+  num_encoder_layers: 6
+  num_decoder_layers: 6
+  num_heads: 8
+  dropout: 0.1
+  label_smoothing: 0.1
+  
+  # Special tokens
+  bos_token_id: 0
+  eos_token_id: 1
+  pad_token_id: 2
+
+# Pretrained encoder
+pretrained:
+  use_pretrained_encoder: true
+  pretrained_encoder_name: "bert-base-multilingual-cased"
+  freeze_encoder: false
+
+# Training Configuration
+training:
+  batch_size: 32
+  num_epochs: 100
+  gradient_accumulation_steps: 2
+  max_grad_norm: 1.0
+  
+  # Optimizer
+  learning_rate: 1.0e-4
+  weight_decay: 0.01
+  adam_beta1: 0.9
+  adam_beta2: 0.999
+  
+  # Scheduler
+  scheduler_type: "cosine"
+  warmup_ratio: 0.1
+  
+  # Mixed precision
+  use_amp: true
+  amp_dtype: "float16"
+  
+  # Teacher forcing
+  teacher_forcing_ratio: 1.0
+  teacher_forcing_decay: 0.0
+  
+  # Frozen components
+  fsq_path: "checkpoints/stage2/best_model.pt"
+  freeze_fsq: true
+
+# Generation evaluation
+generation:
+  eval_generation: true
+  generation_max_length: 256
+  generation_temperature: 1.0
+  generation_num_beams: 4
+
+# Checkpointing
+checkpointing:
+  checkpoint_dir: "checkpoints/stage3"
+  save_every_n_steps: 1000
+  save_every_n_epochs: 1
+  keep_last_n_checkpoints: 3
+
+# Logging
+logging:
+  log_every_n_steps: 50
+  eval_every_n_steps: 500
+  use_wandb: true
+  wandb_project: "biflow-signvip"
+  wandb_run_name: "stage3-translator"
+  wandb_tags: ["stage3", "translator", "training"]
+
+# Data
+data:
+  dataset: "phoenix"
+  data_root: "data/phoenix"
+  train_split: "train"
+  val_split: "val"
+  num_workers: 4
+  pin_memory: true
+  
+  # Token pairs
+  tokens_path: "data/phoenix/tokens"
+
+# Reproducibility
+seed: 42
+deterministic: false

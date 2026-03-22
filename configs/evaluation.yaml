@@ -1,0 +1,121 @@
+# Comprehensive Evaluation Configuration
+
+# Evaluation Suite Settings
+evaluation:
+  compute_semantic: true
+  compute_video_quality: true
+  compute_temporal: true
+  compute_efficiency: true
+  
+  batch_size: 8
+  num_samples: null  # null = use all test samples
+  num_workers: 4
+  
+  output_dir: "evaluation_results"
+  save_predictions: true
+  save_visualizations: true
+  
+  compare_with_baseline: true
+  baseline_model_path: "checkpoints/baseline/diffusion_model.pt"
+
+# Semantic Metrics
+semantic:
+  sign_recognition_model: "pretrained/sign_recognition.pt"
+  compute_bleu: true
+  compute_rouge: true
+  compute_meteor: true
+  max_n_gram: 4
+
+# Video Quality Metrics
+video_quality:
+  compute_fvd: true
+  compute_fid: true
+  compute_lpips: true
+  compute_psnr: true
+  compute_ssim: true
+  fid_feature_dim: 2048
+  sample_frames: 16
+
+# Temporal Coherence Metrics
+temporal:
+  compute_optical_flow: true
+  compute_pose_consistency: true
+  compute_hand_smoothness: true
+  compute_vmaf: true
+
+# Efficiency Metrics
+efficiency:
+  num_warmup_runs: 5
+  num_timed_runs: 20
+  measure_nfe: true
+  measure_memory: true
+  measure_flops: true
+
+# Ablation Studies
+ablation:
+  ode_steps_values: [1, 3, 5, 10, 20, 50]
+  noise_epsilon_values: [0.0, 0.1, 0.3, 0.5, 0.7, 1.0]
+  alpha_schedules: ["linear", "cosine", "learned"]
+  ode_solvers: ["euler", "heun", "rk4", "dopri5"]
+  condition_strength_values: [0.0, 0.25, 0.5, 0.75, 1.0]
+  num_samples_per_config: 100
+
+# Cross-Dataset Evaluation
+cross_dataset:
+  datasets:
+    phoenix:
+      name: "RWTH-PHOENIX-Weather-2014T"
+      data_root: "data/phoenix"
+      language: "German Sign Language"
+    how2sign:
+      name: "How2Sign"
+      data_root: "data/how2sign"
+      language: "American Sign Language"
+    csl_daily:
+      name: "CSL-Daily"
+      data_root: "data/csl_daily"
+      language: "Chinese Sign Language"
+    autsl:
+      name: "AUTSL"
+      data_root: "data/autsl"
+      language: "Turkish Sign Language"
+
+# Statistical Analysis
+statistics:
+  alpha: 0.05
+  n_bootstrap: 10000
+  compute_effect_size: true
+  compute_confidence_intervals: true
+  compute_correlations: true
+
+# Visualization Settings
+visualization:
+  create_radar_charts: true
+  create_pareto_plots: true
+  create_temporal_heatmaps: true
+  create_ablation_plots: true
+  create_comparison_videos: true
+  create_failure_analysis: true
+  
+  # Style
+  figure_dpi: 300
+  figure_format: "pdf"  # For publication
+
+# User Study Configuration (for reference)
+user_study:
+  num_participants: 20
+  languages: ["German Sign Language", "American Sign Language"]
+  metrics:
+    - naturalness
+    - expressiveness
+    - comprehensibility
+    - overall_preference
+  likert_scale: 5
+  comparison_methods: ["biflow", "baseline", "ground_truth"]
+
+# Output Paths
+output:
+  results_dir: "evaluation_results"
+  visualizations_dir: "evaluation_results/visualizations"
+  statistics_dir: "evaluation_results/statistics"
+  reports_dir: "evaluation_results/reports"

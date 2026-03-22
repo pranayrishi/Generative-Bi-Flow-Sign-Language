@@ -1,0 +1,15 @@
+{
+  "sample_id": "sample_001",
+  "input_text": "Thank you",
+  "sign_type": "two_hand_coordinated",
+  "metrics": {
+    "fvd_biflow": 103.90437555047706,
+    "fvd_diffusion": 129.00071504890167,
+    "ssim_biflow": 0.8246703132308225,
+    "ssim_diffusion": 0.8350133867840841,
+    "temporal_biflow": 0.8882816855595913,
+    "temporal_diffusion": 0.8883013481541164
+  },
+  "selection_criteria": "comparison",
+  "generated_at": "2026-01-09T22:44:56.238649"
+}

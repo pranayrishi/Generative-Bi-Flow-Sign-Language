@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-01-09T22:45:05.141944",
+  "total_samples": 100,
+  "selected_samples": {
+    "best_cases": 5,
+    "challenging_cases": 5,
+    "average_cases": 5,
+    "diverse_signs": 5
+  },
+  "output_directory": "comparison_videos",
+  "config": {
+    "panel_size": [
+      256,
+      256
+    ],
+    "fps": 25
+  }
+}

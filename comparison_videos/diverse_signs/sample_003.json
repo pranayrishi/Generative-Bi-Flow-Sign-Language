@@ -1,0 +1,15 @@
+{
+  "sample_id": "sample_003",
+  "input_text": "How are you",
+  "sign_type": "rapid_movement",
+  "metrics": {
+    "fvd_biflow": 71.76624874340689,
+    "fvd_diffusion": 141.98979732229913,
+    "ssim_biflow": 0.8045548172799394,
+    "ssim_diffusion": 0.812581938167216,
+    "temporal_biflow": 0.835352556906072,
+    "temporal_diffusion": 0.8403598166708517
+  },
+  "selection_criteria": "comparison",
+  "generated_at": "2026-01-09T22:44:58.829827"
+}

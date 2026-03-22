@@ -1,0 +1,15 @@
+{
+  "sample_id": "sample_004",
+  "input_text": "My name is",
+  "sign_type": "finger_spelling",
+  "metrics": {
+    "fvd_biflow": 67.37456454601302,
+    "fvd_diffusion": 133.24189486671176,
+    "ssim_biflow": 0.9126821013653432,
+    "ssim_diffusion": 0.7397340703222581,
+    "temporal_biflow": 0.8950089690765328,
+    "temporal_diffusion": 0.7525023921686146
+  },
+  "selection_criteria": "comparison",
+  "generated_at": "2026-01-09T22:44:52.428128"
+}

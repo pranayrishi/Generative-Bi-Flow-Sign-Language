@@ -1,0 +1,15 @@
+{
+  "sample_id": "sample_089",
+  "input_text": "Goodbye",
+  "sign_type": "finger_spelling",
+  "metrics": {
+    "fvd_biflow": 134.3402920893074,
+    "fvd_diffusion": 100.6738505998386,
+    "ssim_biflow": 0.7595053117550928,
+    "ssim_diffusion": 0.6484873060029531,
+    "temporal_biflow": 0.9461402533803351,
+    "temporal_diffusion": 0.858390858626631
+  },
+  "selection_criteria": "comparison",
+  "generated_at": "2026-01-09T22:44:53.389059"
+}

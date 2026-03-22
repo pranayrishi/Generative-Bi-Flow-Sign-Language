@@ -1,0 +1,105 @@
+# Docker Compose for BiFlow-SignViP
+# Supports multi-GPU training and distributed experiments
+
+version: '3.8'
+
+services:
+  # Main training service
+  biflow-train:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: biflow-signvip:latest
+    container_name: biflow-train
+    runtime: nvidia
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+      - WANDB_API_KEY=${WANDB_API_KEY}
+      - CUDA_VISIBLE_DEVICES=0,1,2,3
+    volumes:
+      - ./data:/workspace/data
+      - ./checkpoints:/workspace/checkpoints
+      - ./logs:/workspace/logs
+      - ./evaluation_results:/workspace/evaluation_results
+      - ./configs:/workspace/configs
+    shm_size: '16gb'
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    command: >
+      python scripts/train_stage1_biflow.py 
+      --config configs/stage1_biflow.yaml
+
+  # Evaluation service
+  biflow-eval:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: biflow-signvip:latest
+    container_name: biflow-eval
+    runtime: nvidia
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+      - WANDB_API_KEY=${WANDB_API_KEY}
+    volumes:
+      - ./data:/workspace/data
+      - ./checkpoints:/workspace/checkpoints
+      - ./evaluation_results:/workspace/evaluation_results
+      - ./configs:/workspace/configs
+    shm_size: '8gb'
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    command: >
+      python scripts/evaluate.py
+      --config configs/evaluation.yaml
+
+  # Inference service
+  biflow-infer:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: biflow-signvip:latest
+    container_name: biflow-infer
+    runtime: nvidia
+    ports:
+      - "8000:8000"
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=0
+    volumes:
+      - ./checkpoints:/workspace/checkpoints
+      - ./outputs:/workspace/outputs
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    command: >
+      python scripts/inference_server.py
+      --model_path checkpoints/final/biflow_signvip.pt
+      --port 8000
+
+  # TensorBoard for monitoring
+  tensorboard:
+    image: tensorflow/tensorflow:latest
+    container_name: biflow-tensorboard
+    ports:
+      - "6006:6006"
+    volumes:
+      - ./logs:/logs
+    command: tensorboard --logdir=/logs --host=0.0.0.0 --port=6006
+
+# Networks
+networks:
+  default:
+    driver: bridge

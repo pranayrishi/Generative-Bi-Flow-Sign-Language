@@ -1,0 +1,75 @@
+[
+  {
+    "pattern_id": 0,
+    "pattern_name": "Finger Spelling Degradation",
+    "num_samples": 5,
+    "percentage": 4.201680672268908,
+    "hypothesized_cause": "Latent space compression loses high-frequency spatial details",
+    "proposed_solutions": [
+      "Add finger-specific loss term during training",
+      "Use higher resolution for hand regions",
+      "Implement multi-scale generation"
+    ],
+    "example_sample_ids": [
+      "sample_0041",
+      "sample_0089",
+      "sample_0264",
+      "sample_0442",
+      "sample_0462"
+    ]
+  },
+  {
+    "pattern_id": 1,
+    "pattern_name": "Rapid Motion Failures",
+    "num_samples": 7,
+    "percentage": 5.88235294117647,
+    "hypothesized_cause": "ODE solver uses fixed step size that cannot capture rapid accelerations",
+    "proposed_solutions": [
+      "Implement adaptive step sizing based on motion magnitude",
+      "Add motion-aware conditioning to the velocity network",
+      "Increase ODE steps for high-motion sequences"
+    ],
+    "example_sample_ids": [
+      "sample_0064",
+      "sample_0097",
+      "sample_0102",
+      "sample_0193",
+      "sample_0251"
+    ]
+  },
+  {
+    "pattern_id": 2,
+    "pattern_name": "Rapid Motion Failures",
+    "num_samples": 3,
+    "percentage": 2.5210084033613445,
+    "hypothesized_cause": "ODE solver uses fixed step size that cannot capture rapid accelerations",
+    "proposed_solutions": [
+      "Implement adaptive step sizing based on motion magnitude",
+      "Add motion-aware conditioning to the velocity network",
+      "Increase ODE steps for high-motion sequences"
+    ],
+    "example_sample_ids": [
+      "sample_0227",
+      "sample_0329",
+      "sample_0389"
+    ]
+  },
+  {
+    "pattern_id": 3,
+    "pattern_name": "Finger Spelling Degradation",
+    "num_samples": 4,
+    "percentage": 3.361344537815126,
+    "hypothesized_cause": "Latent space compression loses high-frequency spatial details",
+    "proposed_solutions": [
+      "Add finger-specific loss term during training",
+      "Use higher resolution for hand regions",
+      "Implement multi-scale generation"
+    ],
+    "example_sample_ids": [
+      "sample_0072",
+      "sample_0348",
+      "sample_0350",
+      "sample_0497"
+    ]
+  }
+]

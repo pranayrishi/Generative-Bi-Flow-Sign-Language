@@ -1,0 +1,24 @@
+
+================================================================================
+                    BIFLOW-SIGNVIP STATISTICAL ANALYSIS REPORT
+================================================================================
+Generated: 2026-01-09 22:15
+Samples: 100
+
+VIDEO QUALITY (FVD - Lower is Better)
+  BiFlow: 123.74, Baseline: 143.10, Improvement: 13.5%
+  t = -8.300, p = 5.45e-13, Cohen's d = -1.256 (large)
+  Significant: yes
+
+FRAME QUALITY (SSIM - Higher is Better)  
+  BiFlow: 0.8232, Baseline: 0.7864, Improvement: 4.7%
+  t = 4.856, p = 4.49e-06, Cohen's d = 0.690 (medium)
+  Significant: yes
+
+SEMANTIC QUALITY (BLEU-4 - Higher is Better)
+  BiFlow: 0.1778, Baseline: 0.1542, Improvement: 15.3%
+  t = 3.591, p = 5.15e-04, Cohen's d = 0.533 (medium)
+  Significant: yes
+
+EFFICIENCY: BiFlow is 5.3x faster (45.2 vs 8.5 FPS)
+================================================================================

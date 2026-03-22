@@ -1,0 +1,15 @@
+{
+  "sample_id": "sample_052",
+  "input_text": "Good morning",
+  "sign_type": "facial_expression",
+  "metrics": {
+    "fvd_biflow": 120.09480011847805,
+    "fvd_diffusion": 148.99194121348708,
+    "ssim_biflow": 0.8225235316211127,
+    "ssim_diffusion": 0.7123293203152817,
+    "temporal_biflow": 0.8668477875224376,
+    "temporal_diffusion": 0.8067720554097281
+  },
+  "selection_criteria": "comparison",
+  "generated_at": "2026-01-09T22:44:56.650458"
+}

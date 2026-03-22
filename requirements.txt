@@ -1,0 +1,90 @@
+# Core Deep Learning
+torch>=2.1.0
+torchvision>=0.16.0
+torchaudio>=2.1.0
+lightning>=2.1.0
+
+# Neural ODE
+torchdiffeq>=0.2.3
+torchsde>=0.2.5
+
+# Computer Vision
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+mmpose>=1.2.0
+mmdet>=3.2.0
+mmcv>=2.1.0
+
+# Video Processing
+decord>=0.6.0
+av>=10.0.0
+ffmpeg-python>=0.2.0
+
+# 3D Hand Models
+pytorch3d>=0.7.4
+smplx>=0.1.28
+chumpy>=0.70
+
+# NLP and Metrics
+transformers>=4.35.0
+tokenizers>=0.15.0
+nltk>=3.8.0
+rouge-score>=0.1.2
+sacrebleu>=2.3.0
+
+# Image Quality Metrics
+lpips>=0.1.4
+pytorch-fid>=0.3.0
+piq>=0.8.0
+torchmetrics>=1.2.0
+
+# Video Quality Metrics
+vmaf>=0.0.1
+
+# Optical Flow
+ptlflow>=0.3.0
+
+# Experiment Tracking
+wandb>=0.16.0
+tensorboard>=2.15.0
+mlflow>=2.9.0
+
+# Configuration
+hydra-core>=1.3.0
+omegaconf>=2.3.0
+pyyaml>=6.0.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.18.0
+pandas>=2.1.0
+
+# Statistical Analysis
+scipy>=1.11.0
+statsmodels>=0.14.0
+pingouin>=0.5.3
+
+# Distributed Training
+accelerate>=0.25.0
+
+# Utilities
+tqdm>=4.66.0
+rich>=13.7.0
+einops>=0.7.0
+timm>=0.9.0
+safetensors>=0.4.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Code Quality
+black>=23.0.0
+isort>=5.12.0
+flake8>=6.1.0
+mypy>=1.7.0
+
+# Jupyter
+jupyter>=1.0.0
+ipywidgets>=8.1.0

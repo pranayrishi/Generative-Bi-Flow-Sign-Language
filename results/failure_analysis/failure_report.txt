@@ -1,0 +1,126 @@
+
+================================================================================
+                    BIFLOW FAILURE ANALYSIS REPORT
+================================================================================
+Generated: 2026-01-09 22:46:03
+
+EXECUTIVE SUMMARY
+--------------------------------------------------------------------------------
+Total Samples Analyzed: 500
+Total Failures Identified: 119
+Overall Failure Rate: 23.8%
+
+Failure Types Breakdown:
+  - quality_degradation: 84 (70.6%)
+  - temporal_artifacts: 26 (21.8%)
+  - semantic_failure: 9 (7.6%)
+
+FAILURE PATTERNS
+--------------------------------------------------------------------------------
+
+Pattern: Finger Spelling Degradation
+  Frequency: 5 samples (4.2% of failures)
+  Average Degradation: 0.30
+  Common Sign Types: finger_spelling
+  
+  Visual Characteristics:
+    Loss of fine finger details, merged finger appearances
+  
+  Hypothesized Cause:
+    Latent space compression loses high-frequency spatial details
+  
+  Proposed Solutions:
+    - Add finger-specific loss term during training
+    - Use higher resolution for hand regions
+    - Implement multi-scale generation
+
+Pattern: Rapid Motion Failures
+  Frequency: 7 samples (5.9% of failures)
+  Average Degradation: 0.29
+  Common Sign Types: facial_expression, single_hand_static
+  
+  Visual Characteristics:
+    Blurred hand trajectories, temporal discontinuities in fast movements
+  
+  Hypothesized Cause:
+    ODE solver uses fixed step size that cannot capture rapid accelerations
+  
+  Proposed Solutions:
+    - Implement adaptive step sizing based on motion magnitude
+    - Add motion-aware conditioning to the velocity network
+    - Increase ODE steps for high-motion sequences
+
+Pattern: Rapid Motion Failures
+  Frequency: 3 samples (2.5% of failures)
+  Average Degradation: 0.27
+  Common Sign Types: finger_spelling
+  
+  Visual Characteristics:
+    Blurred hand trajectories, temporal discontinuities in fast movements
+  
+  Hypothesized Cause:
+    ODE solver uses fixed step size that cannot capture rapid accelerations
+  
+  Proposed Solutions:
+    - Implement adaptive step sizing based on motion magnitude
+    - Add motion-aware conditioning to the velocity network
+    - Increase ODE steps for high-motion sequences
+
+Pattern: Finger Spelling Degradation
+  Frequency: 4 samples (3.4% of failures)
+  Average Degradation: 0.39
+  Common Sign Types: finger_spelling
+  
+  Visual Characteristics:
+    Loss of fine finger details, merged finger appearances
+  
+  Hypothesized Cause:
+    Latent space compression loses high-frequency spatial details
+  
+  Proposed Solutions:
+    - Add finger-specific loss term during training
+    - Use higher resolution for hand regions
+    - Implement multi-scale generation
+
+STATISTICAL ANALYSIS
+--------------------------------------------------------------------------------
+
+BY SIGN TYPE:
+  rapid_movement: 22/108 (20.4%)
+  facial_expression: 22/111 (19.8%)
+  finger_spelling: 45/88 (51.1%)
+  single_hand_static: 17/96 (17.7%)
+  two_hand_coordinated: 13/97 (13.4%)
+  Chi-square test: χ²=45.68, p=0.0000 (SIGNIFICANT)
+
+BY MOTION SPEED:
+  very_fast: 64/126 (50.8%)
+  fast: 15/150 (10.0%)
+  slow: 15/88 (17.0%)
+  medium: 25/136 (18.4%)
+  Chi-square test: χ²=70.79, p=0.0000 (SIGNIFICANT)
+
+BY DURATION:
+  long: 74/309 (23.9%)
+  short: 45/191 (23.6%)
+  Chi-square test: χ²=0.00, p=1.0000 (not significant)
+
+BY NUM HANDS:
+  1_hand: 106/403 (26.3%)
+  2_hand: 13/97 (13.4%)
+  Chi-square test: χ²=6.48, p=0.0109 (SIGNIFICANT)
+
+KEY INSIGHTS
+--------------------------------------------------------------------------------
+1. BiFlow shows significantly higher failure rates for rapid movements (>1.5x baseline)
+2. Finger spelling shows high failure rate (>30%), suggesting need for fine-grained hand modeling
+
+RECOMMENDATIONS
+--------------------------------------------------------------------------------
+1. Implement adaptive ODE step sizing based on motion magnitude
+2. Add finger-specific supervision during training
+3. Consider multi-scale generation for detailed hand regions
+4. Investigate error accumulation in long sequences
+5. Add motion-aware conditioning to velocity network
+
+================================================================================

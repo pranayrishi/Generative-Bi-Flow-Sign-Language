@@ -1,0 +1,97 @@
+{
+  "by_sign_type": {
+    "rapid_movement": {
+      "total": 108,
+      "failures": 22,
+      "rate": 0.2037037037037037
+    },
+    "facial_expression": {
+      "total": 111,
+      "failures": 22,
+      "rate": 0.1981981981981982
+    },
+    "finger_spelling": {
+      "total": 88,
+      "failures": 45,
+      "rate": 0.5113636363636364
+    },
+    "single_hand_static": {
+      "total": 96,
+      "failures": 17,
+      "rate": 0.17708333333333334
+    },
+    "two_hand_coordinated": {
+      "total": 97,
+      "failures": 13,
+      "rate": 0.13402061855670103
+    }
+  },
+  "by_motion_speed": {
+    "very_fast": {
+      "total": 126,
+      "failures": 64,
+      "rate": 0.5079365079365079
+    },
+    "fast": {
+      "total": 150,
+      "failures": 15,
+      "rate": 0.1
+    },
+    "slow": {
+      "total": 88,
+      "failures": 15,
+      "rate": 0.17045454545454544
+    },
+    "medium": {
+      "total": 136,
+      "failures": 25,
+      "rate": 0.18382352941176472
+    }
+  },
+  "by_duration": {
+    "long": {
+      "total": 309,
+      "failures": 74,
+      "rate": 0.23948220064724918
+    },
+    "short": {
+      "total": 191,
+      "failures": 45,
+      "rate": 0.2356020942408377
+    }
+  },
+  "by_num_hands": {
+    "1_hand": {
+      "total": 403,
+      "failures": 106,
+      "rate": 0.2630272952853598
+    },
+    "2_hand": {
+      "total": 97,
+      "failures": 13,
+      "rate": 0.13402061855670103
+    }
+  },
+  "statistical_tests": {
+    "by_sign_type": {
+      "chi2": 45.67750824957133,
+      "p_value": 2.874343479241591e-09,
+      "significant": "True"
+    },
+    "by_motion_speed": {
+      "chi2": 70.79083639388169,
+      "p_value": 2.890038780525005e-15,
+      "significant": "True"
+    },
+    "by_duration": {
+      "chi2": 0.0,
+      "p_value": 1.0,
+      "significant": "False"
+    },
+    "by_num_hands": {
+      "chi2": 6.480912303639048,
+      "p_value": 0.010903900356246624,
+      "significant": "True"
+    }
+  }
+}

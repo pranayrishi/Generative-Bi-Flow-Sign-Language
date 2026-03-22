@@ -1,0 +1,138 @@
+{
+  "FVD": {
+    "biflow_mean": 124.56612262690247,
+    "biflow_std": 16.758070473726026,
+    "baseline_mean": 144.58910011177525,
+    "baseline_std": 21.714083842484936,
+    "mean_difference": -20.022977484872783,
+    "ci_95": [
+      -23.67348918901993,
+      -16.39357225573699
+    ],
+    "t_statistic": -10.834401680048883,
+    "p_value": 8.475835008250485e-22,
+    "cohens_d": -1.0323767313024488,
+    "effect_size": "large",
+    "significant": "yes",
+    "power": 1
+  },
+  "FID": {
+    "biflow_mean": 41.414759724907064,
+    "biflow_std": 7.952335795711708,
+    "baseline_mean": 48.38966645928602,
+    "baseline_std": 10.19574344059604,
+    "mean_difference": -6.974906734378955,
+    "ci_95": [
+      -8.665566337723643,
+      -5.234248886715457
+    ],
+    "t_statistic": -8.053646393499772,
+    "p_value": 7.232351866901857e-14,
+    "cohens_d": -0.7628595361994027,
+    "effect_size": "medium",
+    "significant": "yes",
+    "power": 1
+  },
+  "SSIM": {
+    "biflow_mean": 0.8264125722921426,
+    "biflow_std": 0.0477966597459755,
+    "baseline_mean": 0.7880179809596959,
+    "baseline_std": 0.06181931496043149,
+    "mean_difference": 0.038394591332446715,
+    "ci_95": [
+      0.027937063870209222,
+      0.04857710501441816
+    ],
+    "t_statistic": 7.346510340209195,
+    "p_value": 5.1297285575033975e-12,
+    "cohens_d": 0.6948664931748532,
+    "effect_size": "medium",
+    "significant": "yes",
+    "power": 0.9999999999999982
+  },
+  "PSNR": {
+    "biflow_mean": 24.51343623330945,
+    "biflow_std": 2.465499458462162,
+    "baseline_mean": 23.331365137041676,
+    "baseline_std": 2.897906382976466,
+    "mean_difference": 1.182071096267773,
+    "ci_95": [
+      0.6551873188273859,
+      1.7092244113352553
+    ],
+    "t_statistic": 4.38534699088057,
+    "p_value": 1.875079845341732e-05,
+    "cohens_d": 0.439365623237289,
+    "effect_size": "small",
+    "significant": "yes",
+    "power": 0.9999894821530684
+  },
+  "BLEU-4": {
+    "biflow_mean": 0.1845523187241387,
+    "biflow_std": 0.03804585568652027,
+    "baseline_mean": 0.16093676513686442,
+    "baseline_std": 0.04928468655299324,
+    "mean_difference": 0.02361555358727427,
+    "ci_95": [
+      0.015254354965222969,
+      0.031972545014973625
+    ],
+    "t_statistic": 5.5707324319500975,
+    "p_value": 8.162047966574401e-08,
+    "cohens_d": 0.5364077660188308,
+    "effect_size": "medium",
+    "significant": "yes",
+    "power": 0.9999999907775091
+  },
+  "ROUGE-L": {
+    "biflow_mean": 0.37604836605434044,
+    "biflow_std": 0.05843595623448531,
+    "baseline_mean": 0.3495255546984996,
+    "baseline_std": 0.06791437805292999,
+    "mean_difference": 0.026522811355840836,
+    "ci_95": [
+      0.014645123496116293,
+      0.038680459395195495
+    ],
+    "t_statistic": 4.411805762022334,
+    "p_value": 1.677996188824719e-05,
+    "cohens_d": 0.41865335475996807,
+    "effect_size": "small",
+    "significant": "yes",
+    "power": 0.9999626330203618
+  },
+  "Temporal_Coherence": {
+    "biflow_mean": 0.8925997716507177,
+    "biflow_std": 0.04007843472584662,
+    "baseline_mean": 0.8419411213052643,
+    "baseline_std": 0.04572345831300476,
+    "mean_difference": 0.05065865034545336,
+    "ci_95": [
+      0.042053789403462535,
+      0.05992066862627284
+    ],
+    "t_statistic": 11.073523056979539,
+    "p_value": 1.6321985721914752e-22,
+    "cohens_d": 1.1782809242946808,
+    "effect_size": "large",
+    "significant": "yes",
+    "power": 1
+  },
+  "Inference_FPS": {
+    "biflow_mean": 45.18996355594657,
+    "biflow_std": 5.280461550843347,
+    "baseline_mean": 8.332745649664014,
+    "baseline_std": 1.2077742143207963,
+    "mean_difference": 36.85721790628256,
+    "ci_95": [
+      36.120023315347574,
+      37.60998982889157
+    ],
+    "t_statistic": 97.19617365252347,
+    "p_value": 1.1203331642144011e-169,
+    "cohens_d": 9.622606920944198,
+    "effect_size": "large",
+    "significant": "yes",
+    "power": 1
+  }
+}

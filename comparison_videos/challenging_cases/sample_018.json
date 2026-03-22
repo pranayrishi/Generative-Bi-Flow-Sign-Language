@@ -1,0 +1,15 @@
+{
+  "sample_id": "sample_018",
+  "input_text": "See you later",
+  "sign_type": "rapid_movement",
+  "metrics": {
+    "fvd_biflow": 167.71985940958962,
+    "fvd_diffusion": 117.33022257530689,
+    "ssim_biflow": 0.8365996586379293,
+    "ssim_diffusion": 0.6862686371808456,
+    "temporal_biflow": 0.8712190747844678,
+    "temporal_diffusion": 0.8080634953255379
+  },
+  "selection_criteria": "comparison",
+  "generated_at": "2026-01-09T22:44:54.211344"
+}
